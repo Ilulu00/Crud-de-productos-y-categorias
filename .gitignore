@@ -1,0 +1,49 @@
+# Entornos virtuales
+venv/
+env/
+ENV/
+.env/
+.venv/
+
+# Archivos de variables de entorno 
+.env
+.env.local
+.env.*.local
+
+# Archivos de base de datos locales, si se amplia a sqlite xd
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Directorios de herramientas
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+htmlcov/
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de log
+*.log
+
+# Archivos de configuración local 
+config_local.py
+database/config_local.py
+
+# Archivos generados por SQLAlchemy o Alembic
+alembic/versions/*.pyc

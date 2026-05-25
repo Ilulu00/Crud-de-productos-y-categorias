@@ -1,0 +1,1 @@
+"""Clase simplemente para que el programa sepa que aqui esta la parte de la base de datos. Lo aprendi en programacion de software xd"""

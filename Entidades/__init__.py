@@ -1,0 +1,1 @@
+"""Clase simplemente para que el programa sepa que aqui estan las entidades. Lo aprendi en programacion de software xd"""
